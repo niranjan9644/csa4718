@@ -1,0 +1,12 @@
+Configuration                Params   ValAcc  TestAcc
+Baseline (16-32, k3)          13706   0.9861   0.9750
+1 conv layer (16)             17258   0.9630   0.9639
+3 conv layers (8-16-32)      137674   0.9769   0.9722
+Wide (32-64)                  35914   0.9861   0.9750
+Kernel 5                      22154   0.9815   0.9639
+No dropout                    13706   0.9537   0.9556
+Dropout 0.5                   13706   0.9815   0.9639
+LR 1e-2                       13706   0.9861   0.9639
+LR 1e-4                       13706   0.8472   0.8611
+
+Best configuration: Baseline (16-32, k3) with test accuracy 0.9750

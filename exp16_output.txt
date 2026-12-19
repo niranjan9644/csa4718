@@ -1,0 +1,9 @@
+Task A - signal forecasting
+     Model  Params  Train time (s)  Test RMSE  Test MAE
+SimpleRNN    1121          7.5048     0.0842    0.0687
+     LSTM    4385          9.8734     0.0857    0.0673
+
+Task B - adding problem, baseline MSE (always predict mean) = 0.1684
+    Model  Params  Final val MSE  Test MSE
+SimpleRNN    2497        0.15739   0.18284
+     LSTM    9841        0.00023   0.00023

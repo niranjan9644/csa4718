@@ -1,0 +1,8 @@
+Setting                 steps  first NaN step  median grad norm  max grad norm  final loss
+No clipping               192               1         6.606e+16      6.606e+16         nan
+Clip global norm = 1      192            None         2.137e+01      2.703e+15      0.1065
+(Gradient norms for the clipped run are measured BEFORE clipping; the update uses norm <= 1.)
+Steps with raw gradient norm > 100: no clip = 1, clipped = 79
+
+Built-in SGD(global_clipnorm=1.0): loss per epoch = [4.4286096e+07 3.6675310e+02 6.9260000e-01 1.1570000e-01 7.0300000e-02
+ 3.4700000e-02]

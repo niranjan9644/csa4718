@@ -1,0 +1,18 @@
+Manual BPTT: gradient norm flowing backward through time
+  dL/dz at time step 6: 1.128065
+  dL/dz at time step 5: 0.391227
+  dL/dz at time step 4: 0.451500
+  dL/dz at time step 3: 0.427057
+  dL/dz at time step 2: 0.363064
+  dL/dz at time step 1: 0.085698
+
+Loss: manual = 7.322743, TensorFlow = 7.322743
+dL/dU matches autodiff: True
+dL/dW matches autodiff: True
+dL/db matches autodiff: True
+
+recurrent scale 0.5: |dL/dh_t| at t=50: 2.000e+00, t=25: 5.412e-08, t=1: 2.962e-15
+
+recurrent scale 1.0: |dL/dh_t| at t=50: 2.000e+00, t=25: 5.639e-01, t=1: 4.721e-01
+
+recurrent scale 1.6: |dL/dh_t| at t=50: 2.000e+00, t=25: 1.231e+00, t=1: 1.207e+02

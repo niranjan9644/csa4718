@@ -1,0 +1,19 @@
+Data shape: (1797, 64)
+
+First 10 explained-variance ratios: [0.1203 0.0956 0.0844 0.065  0.0486 0.0421 0.0394 0.0339 0.03   0.0293]
+Components needed for 80% variance: 21
+Components needed for 90% variance: 31
+Components needed for 95% variance: 40
+Components needed for 99% variance: 54
+
+Manual eigenvalues match sklearn explained_variance_: True
+
+Components | Reconstruction MSE
+         2 | 0.7473
+         5 | 0.5586
+        10 | 0.3920
+        20 | 0.1972
+        30 | 0.1018
+        40 | 0.0469
+        50 | 0.0164
+        64 | 0.0000
