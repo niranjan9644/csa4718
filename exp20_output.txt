@@ -1,0 +1,16 @@
+True noise variance     : 0.25
+Estimated noise variance: 0.2499
+Reconstruction MSE (q=3): 0.1753
+
+ q | avg log-likelihood | est. noise var | recon MSE | sklearn PCA.score
+ 1 |           -26.8597 |        10.6081 |    9.7364 |   -26.8597
+ 2 |           -24.5390 |         4.8131 |    3.9300 |   -24.5390
+ 3 |           -15.2022 |         0.2499 |    0.1753 |   -15.2022
+ 4 |           -15.1982 |         0.2449 |    0.1687 |   -15.1982
+ 5 |           -15.1941 |         0.2389 |    0.1610 |   -15.1941
+ 6 |           -15.1895 |         0.2315 |    0.1515 |   -15.1895
+ 7 |           -15.1857 |         0.2231 |    0.1411 |   -15.1857
+ 8 |           -15.1843 |         0.2162 |    0.1325 |   -15.1843
+sklearn PCA(n_components='mle') selects: 3 (true = 3)
+
+Digits: noisy-input MSE vs clean = 0.0623, PPCA-reconstruction MSE vs clean = 0.0237, estimated noise var = 0.0771
